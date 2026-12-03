@@ -1,0 +1,21 @@
+services:
+  shard-0:
+    build: ./shard
+    environment:
+      SHARD_NAME: shard-0
+
+  shard-1:
+    build: ./shard
+    environment:
+      SHARD_NAME: shard-1
+
+  ambassador:
+    build: ./ambassador
+    environment:
+      SHARD_0_URL: http://shard-0:3000
+      SHARD_1_URL: http://shard-1:3000
+    ports:
+      - "8081:8081"
+    depends_on:
+      - shard-0
+      - shard-1

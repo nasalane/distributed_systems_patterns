@@ -5,4 +5,5 @@ Quick runnable examples for learning the patterns in *Designing Distributed Syst
 ## Examples
 
 1. [Sidecar](./01-sidecar/) — add request logging to an application using a companion proxy container.
+2. [Ambassador](./02-ambassador/) — route requests to backend shards through a local proxy.
 
