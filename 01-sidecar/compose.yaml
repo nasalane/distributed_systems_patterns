@@ -1,0 +1,14 @@
+services:
+  app:
+    build: ./app
+    expose:
+      - "3000"
+
+  sidecar:
+    build: ./sidecar
+    environment:
+      APP_URL: http://app:3000
+    ports:
+      - "8080:8080"
+    depends_on:
+      - app

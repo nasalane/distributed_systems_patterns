@@ -1,0 +1,8 @@
+# Distributed Systems Patterns 
+
+Quick runnable examples for learning the patterns in *Designing Distributed Systems* by Brendan Burns. ier examples.
+
+## Examples
+
+1. [Sidecar](./01-sidecar/) — add request logging to an application using a companion proxy container.
+
