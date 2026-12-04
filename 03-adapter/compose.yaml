@@ -1,0 +1,21 @@
+services:
+  plain-app:
+    build: ./plain-app
+    environment:
+      ADAPTER_HOST: adapter
+      ADAPTER_PORT: "9000"
+    depends_on:
+      - adapter
+
+  json-app:
+    build: ./json-app
+    environment:
+      ADAPTER_HOST: adapter
+      ADAPTER_PORT: "9000"
+    depends_on:
+      - adapter
+
+  adapter:
+    build: ./adapter
+    expose:
+      - "9000"
